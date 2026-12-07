@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Pay Calculator",
+    "slug": "comp3074-pay-calculator",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "ca.comp3074.paycalculator"
+    }
+  }
+}

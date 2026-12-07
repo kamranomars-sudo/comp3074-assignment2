@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+.pdf-reader/
+.pdf-tools/
+dist/
+output/
+*.log
